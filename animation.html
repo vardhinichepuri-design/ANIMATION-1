@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Animation Example</title>
+    <style>
+    body{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        background: red;
+    }
+    .ball{
+        width:80px;
+        height:80px;
+        background: linear-gradient(135deg,yellow,blue);
+        border: 50%;
+    position:relative;
+    animation:bounce 25 infinite ease-in-out;
+}
+@keyframes bounce{
+    0%,
+    100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform:translateY(200px);
+    }
+}
+</style>
+</head>
+<body>
+    <div class="ball"></div>
+</body>
+</html>
